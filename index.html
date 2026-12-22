@@ -106,7 +106,7 @@ details{border:1px solid var(--line);border-radius:18px;padding:20px 24px;margin
 var gl=false;try{gl=!!document.createElement('canvas').getContext('webgl2')}catch(e){}
 var gezien=Date.now()-(+L.get('ktnd_gezien')||0)<864e5;
 window.ktnd3d=gl&&!r&&!c.saveData;if(window.ktnd3d)document.documentElement.classList.add('d3');
-window.ktndSpeel=gl&&(q||(!r&&!c.saveData&&!gezien&&!location.hash&&L.get('ktnd_intro')!=='off'));
+window.ktndSpeel=(q||(!r&&!c.saveData&&!gezien&&!location.hash&&L.get('ktnd_intro')!=='off'));
 if(!window.ktndSpeel){document.body.classList.remove('intro');document.body.classList.add('nointro')}})();
 </script>
 <canvas id="d3" aria-hidden="true"></canvas><div class="stage" id="stage" role="dialog" aria-label="Intro: iemand koopt een flesje bij een KTND-automaat"><div class="laad" aria-hidden="true"><b>KTND</b><i>VENDINGS</i></div><video id="film" muted playsinline preload="auto" disablepictureinpicture aria-hidden="true"></video><div class="cap"><span><em>Altijd een verfrissing</em></span><span><em class="grad">binnen handbereik</em></span></div><button class="skip" id="skip">Overslaan</button></div><script>if(window.ktndSpeel){var v=document.getElementById("film");v.src=innerWidth/innerHeight<.8?"/media/intro-staand.mp4":"/media/intro-breed.mp4";v.load()}</script>
