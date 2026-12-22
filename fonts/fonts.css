@@ -1,0 +1,9 @@
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/cormorant-400.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/cormorant-500.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/cormorant-600.woff2) format('woff2')}
+@font-face{font-family:'Cormorant Garamond vangnet';src:local('Georgia'),local('Times New Roman');size-adjust:89.0%;ascent-override:103.8%;descent-override:32.2%;line-gap-override:0.0%}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:300;font-display:swap;src:url(/fonts/montserrat-300.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/montserrat-400.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/montserrat-500.woff2) format('woff2')}
+@font-face{font-family:'Montserrat';font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/montserrat-600.woff2) format('woff2')}
+@font-face{font-family:'Montserrat vangnet';src:local('Arial'),local('Helvetica');size-adjust:112.9%;ascent-override:85.7%;descent-override:22.2%;line-gap-override:0.0%}
